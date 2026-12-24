@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Secret</title>
+<style>
+body{margin:0;background:black;color:#22c55e;font-family:monospace;text-align:center;padding:25px 18px;overflow-x:hidden}
+#terminal{text-align:left;font-size:15px;min-height:230px;white-space:pre-line}
+#count{font-size:70px;font-weight:bold}
+#barBox{width:100%;height:18px;border:2px solid #22c55e;border-radius:20px;overflow:hidden}
+#bar{height:100%;width:0%;background:#22c55e;transition:1s}
+#like{display:none;position:fixed;inset:0;background:#ec4899;color:white;font-size:52px;font-weight:bold;padding-top:45vh;z-index:10;font-family:sans-serif}
+#granted{display:none;font-size:38px;font-weight:bold;margin-top:60px}
+#gift,#page2{display:none;color:white;font-family:sans-serif}
+h1{color:#facc15;font-size:42px}
+.tree{font-size:105px;animation:bounce 1.2s infinite alternate}
+@keyframes bounce{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+.lights{font-size:26px;animation:blink .7s infinite alternate}
+@keyframes blink{from{opacity:1}to{opacity:.25}}
+#typing{font-size:21px;color:#bbf7d0;min-height:65px}
+.card{background:rgba(255,255,255,.12);border:2px solid #facc15;border-radius:22px;padding:22px;margin-top:18px;font-size:19px;line-height:1.7;text-align:left}
+button{background:#dc2626;color:white;border:none;padding:15px 30px;border-radius:30px;font-size:17px;margin-top:16px}
+a{color:#facc15;font-size:17px}
+.snow{position:fixed;top:-20px;animation:fall linear forwards;pointer-events:none;z-index:3}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+
+<div id="like">I like you ❤️</div>
+
+<div id="hack">
+<h2>⚠️ PLEASE, WAIT A MOMENT</h2>
+<div id="count">10</div>
+<div id="barBox"><div id="bar"></div></div>
+<p id="terminal"></p>
+</div>
+
+<div id="granted"> ACCESS GRANTED ,
+WAIT A MOMENT🎁</div>
+
+<!-- PAGE 1 -->
+<div id="gift">
+<div class="lights">🔴 🟡 🟢 🔵 🟣 🔴 🟡 🟢</div>
+<div class="tree">🎄</div>
+<h1>Hello!</h1>
+<h2>Now it's 25/12/2026 🎅</h2>
+<p id="typing"></p>
+<button onclick="openPage2()">Kanda Hano 🎁</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2">
+<div class="lights">🔴 🟡 🟢 🔵 🟣 🔴 🟡 🟢</div>
+<h1>🎄 Noheli Nziza 🎄</h1>
+
+<div class="card"> 
+Ku nshuti yange nziza,🌹🌺 ❤️<br><br>
+
+Niba ugeze hano, bivuga ko wategereje umwanya munini
+ukabona ACCESS GRANTED,
+ukongera ugakanda "Kanda Hano"
+Uri inshuti yihangana koko! 🌺🌼✨😄<br><br>
+
+<b>💌 Ibaruwa yanjye</b><br><br>
+
+Muri uyu mwaka wose wabaye umuntu w'ingenzi cyane kuri nge.
+Hari igihe nasekaga kubera wowe, hari igihe numvise ndi ngenyine
+wowe ukaba uri hafi, hari n'igihe tutavuganye cyane
+ariko nkumva ko uri inshuti yanjye koko🥀🌷.<br><br>
+
+Sinzi niba ubizi, ariko hari amagambo make uvuga
+akanshimisha umunsi wose. Hari n'agaseko kawe
+gatuma nibagirwa ibibazo byanjye byose🌹🌼.<br><br>
+
+Muri iyi Noheli, nkwifurije:<br>
+🎄 Amahoro mu mutima wawe<br>
+✨ Ibyishimo bitagira iherezo<br>
+💪 Imbaraga zo gukora ibyo wifuza<br>
+❤️ Abantu bagukunda by'ukuri<br>
+🎁 Impano nziza no guhirwa<br><br>
+
+Umwaka mushya uzakubere uw'amahirwe,uzagire inshuti z'umumaro,uzatsinde amasomo yawe ndetse n'ubuzima bwiza.
+Kandi ntuzibagirwe Israel wawe, tuzakomeza kuba inshuti! 💐🌹😄<br><br>
+
+<b>Ukuri kwange nuko twamenyanye</b><br><br>
+
+<b>1.</b> ubundi ndi umuntu ucecetse cyn pe uhereye nkiri umwana ku buryo mba numva kugira amagambo menshi ntacyo bimaze ikindi knd ndi umuntu ukunda abantu banyitaho cyn cyn abanganiriza kuko ntabona abantu benshi tuganira🌹🌷 <br><br>
+
+<b>2.</b> Ark nubwo bimeze bityo ntabwo hajya habura ibintu bimpindura means ko hari abantu tujya duhura guceceka kwange nkakureka nkavuga koko ,Abo bantu mba mbafata nkinshuti zange koko knd mba nshaka kubitaho byukuri knd mpora nsenga ngo ubucuti bwacu bukomere kurushaho 🎄💡<br><br>
+
+<b>3.</b> icyo nashakaga kukubwira ni uko wambereye inshuti y'umumaro mu gihe gito tumaze tumenyanye knd ndizera ko ubucuti bwacu buzakomeza💮🌹<br><br>
+
+<b>4.</b> Ibi byose mbikoze ngirango nkwifurize Noheli nziza n'umwaka mushya muhire wa 2027 Imana izakujye imbere knd izakurwanirire muri byose✨💫<br><br>
+<b>5.</b>usome Zaburi ya 23<br><br>
+
+<b>🌟 Ibyo nkwifuriza bya nyuma</b><br><br>
+
+Nkwifurije ko buri gitondo uzajya ubyuka useka,
+buri mugoroba ujye uryama wumva uri mu mahoro.
+Nkwifurije inshuti nziza nkawe ubwawe,
+kuko umuntu nkawe aboneka gake🔥💖✨.<br><br>
+
+Noheli nziza ISHIMWE_Anabella 🎅🎄<br>
+Umwaka mushya muhire! 🎆<br><br>
+
+<b>Urukundo rwinshi,<br>Israel ❤️🎁✨</b>
+</div>
+
+<br>
+<a target="_blank" href="https://www.singing-bell.com/wp-content/uploads/2016/12/We-wish-you-a-Merry-Christmas-feat.-Sonia-Ter-Hovanessian-Singing-Bell.mp3">
+🎵 Fungura indirimbo muri Chrome
+</a>
+<br>
+<button onclick="backPage()">⬅️ Subira Inyuma</button>
+<p><br></p>
+</div>
+
+<audio id="song" loop src="https://www.singing-bell.com/wp-content/uploads/2016/12/We-wish-you-a-Merry-Christmas-feat.-Sonia-Ter-Hovanessian-Singing-Bell.mp3"></audio>
+
+<script>
+let lines=[
+"> Connecting to Israel's secret server...",
+"> Bypassing security...",
+"> Password found: ********",
+"> Opening my secret...",
+"> Loading Christmas gift...",
+"> Decrypting message...",
+"> Almost done..."
+];
+let time=10,line=0;
+let terminal=document.getElementById("terminal");
+
+let hackTimer=setInterval(()=>{
+ time--;
+ document.getElementById("count").innerHTML=time;
+ document.getElementById("bar").style.width=((10-time)*10)+"%";
+ if(line<lines.length){
+   terminal.innerHTML+=lines[line]+"\n";
+   line++;
+ }
+ if(time==5){
+   let like=document.getElementById("like");
+   like.style.display="block";
+   setTimeout(()=>{like.style.display="none";},400);
+ }
+ if(time<=0){
+   clearInterval(hackTimer);
+   document.getElementById("hack").style.display="none";
+   document.getElementById("granted").style.display="block";
+   document.body.style.background="#052e16";
+   setTimeout(showGift,1800);
+ }
+},1000);
+
+function showGift(){
+ document.getElementById("granted").style.display="none";
+ document.getElementById("gift").style.display="block";
+ document.body.style.background="linear-gradient(#020617,#14532d)";
+ typeText();
+ setInterval(snow,300);
+}
+let text="I wish you a Merry Christmas! Nkwifurije Noheli nziza, amahoro, n'ibyishimo byinshi! 🎄✨";
+let i=0;
+function typeText(){
+ if(i<text.length){
+   document.getElementById("typing").innerHTML+=text[i];
+   i++;
+   setTimeout(typeText,60);
+ }
+}
+function openPage2(){
+ document.getElementById("gift").style.display="none";
+ document.getElementById("page2").style.display="block";
+ window.scrollTo(0,0);
+ document.getElementById("song").play();
+}
+function backPage(){
+ document.getElementById("page2").style.display="none";
+ document.getElementById("gift").style.display="block";
+ window.scrollTo(0,0);
+}
+function snow(){
+ let s=document.createElement("div");
+ s.className="snow";s.innerHTML="❄️";
+ s.style.left=Math.random()*100+"vw";
+ s.style.fontSize=(12+Math.random()*20)+"px";
+ s.style.animationDuration=(3+Math.random()*4)+"s";
+ document.body.appendChild(s);
+ setTimeout(()=>s.remove(),7000);
+}
+</script>
+</body>
+</html>
